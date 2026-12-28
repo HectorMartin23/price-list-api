@@ -8,12 +8,14 @@ client = TestClient(app)
 
 
 def test_health() -> None:
+    """Health."""
     response = client.get("/health")
     assert response.status_code == 200
     assert response.json() == {"status": "ok"}
 
 
 def test_validate_reports_row_errors() -> None:
+    """Validate reports row errors."""
     response = client.post(
         "/price-lists/validate",
         json={
@@ -34,6 +36,7 @@ def test_validate_reports_row_errors() -> None:
 
 
 def test_compare_flags_increase_new_and_discontinued() -> None:
+    """Compare flags increase new and discontinued."""
     response = client.post(
         "/price-lists/compare",
         json={
@@ -59,6 +62,7 @@ def test_compare_flags_increase_new_and_discontinued() -> None:
 
 
 def test_compare_price_drop_is_not_flagged() -> None:
+    """Compare price drop is not flagged."""
     response = client.post(
         "/price-lists/compare",
         json={

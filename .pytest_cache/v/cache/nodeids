@@ -1,0 +1,6 @@
+[
+  "tests/test_api.py::test_compare_flags_increase_new_and_discontinued",
+  "tests/test_api.py::test_compare_price_drop_is_not_flagged",
+  "tests/test_api.py::test_health",
+  "tests/test_api.py::test_validate_reports_row_errors"
+]
