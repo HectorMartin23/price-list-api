@@ -1,0 +1,7 @@
+{
+  "current": [
+    {"sku": "VALVE-100", "name": "Example valve", "price": 45.90, "currency": "EUR"},
+    {"sku": "PUMP-200", "name": "Example pump", "price": 192.00, "currency": "EUR"},
+    {"sku": "NEW-300", "name": "New example item", "price": 27.75, "currency": "EUR"}
+  ]
+}

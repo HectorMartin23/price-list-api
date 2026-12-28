@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "price-list-api"
+version = "1.0.0"
+description = "FastAPI service to validate and compare supplier price lists."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "pydantic>=2.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
